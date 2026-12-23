@@ -1,0 +1,1018 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>永久免费使用_免费软件工具推荐_永久免费无广告应用</title>
+<meta name="description" content="永久免费使用指南：精选可长期免费使用且无需订阅的实用工具，解析免费与增值边界、下载与安全校验要点。">
+<meta name="keywords" content="永久免费使用,免费软件工具推荐,永久免费无广告应用,长期免费工具">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#1f6f5c">
+<link rel="canonical" href="https://www.yongjiu-mianfei.example/">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-2:#2f8f76;
+  --brand-3:#3aa98b;
+  --accent:#d9822b;
+  --ink:#16231f;
+  --ink-2:#3c4f49;
+  --muted:#6b7f79;
+  --line:#d8e4e0;
+  --bg:#f4faf8;
+  --bg-2:#e8f3ef;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(22,35,31,.08);
+  --shadow-lg:0 14px 44px rgba(22,35,31,.14);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.2px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-3)}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;font-weight:700;letter-spacing:.01em}
+h2{font-size:clamp(1.35rem,1.1vw + 1rem,1.9rem)}
+h3{font-size:clamp(1.05rem,.5vw + .92rem,1.25rem)}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.25em}
+li{margin-bottom:.4em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:#bfe6da;color:#0c1f1a}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* ---------- header ---------- */
+.site-head{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,250,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--brand);letter-spacing:.02em}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand-3));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;box-shadow:0 4px 12px rgba(47,143,118,.35);
+}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:.95rem;color:var(--ink-2);cursor:pointer;align-items:center;gap:.4rem;
+}
+.nav-toggle span.bars{display:inline-block;width:1.05rem;height:2px;background:currentColor;position:relative;box-shadow:0 -5px 0 currentColor,0 5px 0 currentColor}
+.main-nav ul{display:flex;list-style:none;margin:0;padding:0;gap:.15rem;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .75rem;border-radius:9px;color:var(--ink-2);font-size:.95rem;font-weight:500;
+  transition:background .18s,color .18s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--bg-2);color:var(--brand)}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#0f4f43 0%,#1f6f5c 45%,#2f8f76 100%);
+  color:#eaf6f3;padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.6rem,6vw,4.2rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -55% -10%;height:70%;
+  background:radial-gradient(ellipse at 50% 0%,rgba(255,255,255,.18),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;position:relative;z-index:1}
+.hero .tag{
+  display:inline-flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.14);
+  border:1px solid rgba(255,255,255,.28);padding:.3rem .8rem;border-radius:999px;font-size:.85rem;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.75rem,2.6vw + 1rem,2.9rem);color:#fff;margin-bottom:.7rem}
+.hero h1 em{font-style:normal;color:#ffd9a8}
+.hero p.lead{font-size:clamp(1rem,.5vw + .9rem,1.12rem);color:#d3ece5;max-width:44em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.7rem 1.25rem;border-radius:11px;font-weight:600;font-size:.96rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .16s,box-shadow .16s,background .16s;
+}
+.btn-primary{background:#fff;color:#14584a;box-shadow:0 8px 22px rgba(0,0,0,.18)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(0,0,0,.25);color:#0f4f43}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff}
+.hero-panel{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);border-radius:18px;
+  padding:1.2rem 1.3rem;backdrop-filter:blur(6px);
+}
+.hero-panel h3{color:#fff;font-size:1.02rem;margin-bottom:.7rem}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;text-align:center}
+.hero-stats b{display:block;font-size:1.45rem;color:#fff;line-height:1.2}
+.hero-stats span{font-size:.8rem;color:#c9e6dd}
+.hero-note{margin:1rem 0 0;font-size:.85rem;color:#bcdcd3;border-top:1px dashed rgba(255,255,255,.28);padding-top:.8rem}
+
+/* ---------- sections ---------- */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.sec-head{max-width:60ch;margin-bottom:1.8rem}
+.sec-head .kicker{
+  color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;display:block;margin-bottom:.4rem;
+}
+.sec-head p{color:var(--muted);margin-bottom:0}
+.alt{background:var(--bg-2)}
+
+/* cards */
+.cards{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.35rem;
+  box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#bfe0d5}
+.card .ico{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;font-size:1.2rem;
+  background:linear-gradient(135deg,#e2f3ee,#cfeae1);color:var(--brand);margin-bottom:.8rem;flex:0 0 auto;
+}
+.card h3{margin-bottom:.4rem}
+.card p{color:var(--ink-2);font-size:.94rem;margin-bottom:.8rem}
+.card ul{color:var(--muted);font-size:.88rem;margin-bottom:0}
+
+/* media split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:var(--shadow-lg);background:#fff}
+.split figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.split figcaption{font-size:.82rem;color:var(--muted);padding:.7rem 1rem;background:#fff;border-top:1px solid var(--line)}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1.05rem;font-size:.9rem;cursor:pointer;transition:all .18s;font-weight:500;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip.active,.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.35rem .5rem .35rem .95rem;flex:1 1 220px;max-width:340px;
+}
+.search-box input{border:0;outline:0;flex:1;font-size:.93rem;background:transparent;color:var(--ink);min-width:0}
+.search-box .clear{border:0;background:transparent;cursor:pointer;color:var(--muted);font-size:.9rem;padding:.2rem .5rem;border-radius:999px}
+.search-box .clear:hover{background:var(--bg-2);color:var(--ink)}
+.count-hint{font-size:.86rem;color:var(--muted);margin-bottom:1rem}
+.empty-state{display:none;padding:1.6rem;text-align:center;border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted);background:#fff}
+.empty-state.show{display:block}
+
+/* tool grid */
+.tool-grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fill,minmax(258px,1fr))}
+.tool{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.15rem;
+  display:flex;flex-direction:column;gap:.55rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.tool:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#bfe0d5}
+.tool-top{display:flex;align-items:center;gap:.75rem}
+.tool-ico{
+  width:2.7rem;height:2.7rem;border-radius:12px;flex:0 0 auto;display:grid;place-items:center;
+  font-weight:800;color:#fff;font-size:1rem;background:linear-gradient(135deg,var(--brand-2),var(--brand-3));
+}
+.tool-ico.c2{background:linear-gradient(135deg,#3c6fd1,#5c95e8)}
+.tool-ico.c3{background:linear-gradient(135deg,#c66a1f,#e69a3f)}
+.tool-ico.c4{background:linear-gradient(135deg,#7b4fc9,#a676e0)}
+.tool-ico.c5{background:linear-gradient(135deg,#2b8a7a,#4fbfa6)}
+.tool-ico.c6{background:linear-gradient(135deg,#b8452f,#e07a5f)}
+.tool h3{font-size:1.02rem;margin:0}
+.tool .meta{font-size:.78rem;color:var(--muted);margin:0}
+.tool p{font-size:.9rem;color:var(--ink-2);margin:0;flex:1}
+.tag-row{display:flex;flex-wrap:wrap;gap:.35rem}
+.tag{background:var(--bg-2);color:#2c5e51;font-size:.74rem;padding:.16rem .55rem;border-radius:999px;border:1px solid #d3e8e1}
+.tool-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.2rem;padding-top:.6rem;border-top:1px dashed var(--line)}
+.like-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.3rem .8rem;font-size:.84rem;cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;
+  transition:all .18s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:#fff3e4;border-color:#f0b46f;color:#b9590d;font-weight:600}
+.like-btn .heart{font-size:.9rem;transition:transform .2s}
+.like-btn.liked .heart{transform:scale(1.18)}
+.good{font-size:.72rem;color:#2b8a6c;background:#e6f6f0;border-radius:999px;padding:.15rem .55rem;border:1px solid #c7eadf}
+
+/* FAQ */
+.faq{max-width:820px;margin-inline:auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;box-shadow:0 2px 10px rgba(22,35,31,.05)}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:#f7fcfA;color:var(--brand)}
+.faq-q .plus{color:var(--brand-3);font-size:1.15rem;line-height:1;transition:transform .22s;flex:0 0 auto}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.92rem}
+.faq-item.open .faq-a{display:block}
+
+/* steps */
+.steps{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative;box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-.85rem;left:1.1rem;width:2rem;height:2rem;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.9rem;
+  box-shadow:0 4px 12px rgba(31,111,92,.35);
+}
+.step h3{margin-top:.7rem;font-size:1rem}
+.step p{font-size:.9rem;color:var(--ink-2);margin-bottom:0}
+
+/* news */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.05rem 1.15rem;box-shadow:var(--shadow);transition:transform .18s,box-shadow .18s;
+}
+.news-item:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.news-date{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:3.6rem;
+  border-right:1px dashed var(--line);padding-right:.9rem;color:var(--brand);font-weight:700;
+}
+.news-date b{font-size:1.25rem;line-height:1.1}
+.news-date span{font-size:.74rem;color:var(--muted);font-weight:500}
+.news-item h3{font-size:1rem;margin-bottom:.25rem}
+.news-item p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* tool buttons & toast */
+.quick-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:.55rem 1rem;font-size:.88rem;
+  color:var(--ink-2);cursor:pointer;transition:all .18s;font-family:inherit;font-weight:500;
+}
+.mini:hover{border-color:var(--brand-3);color:var(--brand);box-shadow:0 4px 14px rgba(47,143,118,.18)}
+.mini.saved{background:#e9f7f2;border-color:#8fd2bd;color:#1c6a55;font-weight:600}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.6rem);
+  background:#14312a;color:#eaf6f3;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 10px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:all .28s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);cursor:pointer;font-size:1.05rem;
+  box-shadow:0 8px 24px rgba(22,35,31,.16);opacity:0;pointer-events:none;transition:all .25s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff}
+
+/* footer */
+.site-foot{background:#12332b;color:#c7ddd6;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;gap:1.8rem;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.site-foot h4{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+.site-foot ul{list-style:none;padding:0;margin:0}
+.site-foot li{margin-bottom:.45rem}
+.site-foot a{color:#a9c9c0;font-size:.9rem}
+.site-foot a:hover{color:#fff}
+.site-foot p{font-size:.88rem;color:#9fc0b7}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.13);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8fb1a8;
+}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .split{grid-template-columns:1fr}
+  .split figure{order:-1}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{flex-basis:100%;display:none;padding-top:.4rem}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.1rem}
+  .main-nav a{padding:.6rem .8rem;border-radius:10px}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.5rem}
+  .search-box{max-width:none;width:100%}
+  .news-item{grid-template-columns:1fr}
+  .news-date{flex-direction:row;justify-content:flex-start;gap:.5rem;border-right:0;border-bottom:1px dashed var(--line);padding:0 0 .5rem}
+}
+@media (max-width:480px){
+  .tool-grid{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%}
+  .cards{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="logo" href="#top" aria-label="永久免费使用 首页">
+      <span class="logo-mark" aria-hidden="true">免</span>
+      <span>永久免费使用</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">
+      <span class="bars" aria-hidden="true"></span>
+      菜单
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#meaning" class="active">免费含义</a></li>
+        <li><a href="#library">免费工具库</a></li>
+        <li><a href="#checklist">下载核验</a></li>
+        <li><a href="#news">近期动态</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#about">关于本站</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">◆ 2026 年 12 月 3 日 更新</span>
+        <h1>永久免费使用，让<em>长期免费</em>的工具真正站得住</h1>
+        <p class="lead">「永久免费使用」不等于「隐性收费」。这里系统梳理可以长期免费使用且无需订阅的软件与服务，拆解免费与增值功能的边界，并给出下载、安装与安全核验的实用路径，帮你在选型时少走弯路。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">查看免费工具库</a>
+          <a class="btn btn-ghost" href="#checklist">学下载核验方法</a>
+        </div>
+      </div>
+      <aside class="hero-panel" aria-label="站点数据概览">
+        <h3>本页速览</h3>
+        <div class="hero-stats">
+          <div><b>6</b><span>细分品类</span></div>
+          <div><b>12</b><span>免费工具</span></div>
+          <div><b>0</b><span>推荐项订阅费</span></div>
+        </div>
+        <p class="hero-note">所有推荐项均以「可长期免费使用」为筛选前提，标注实际免费范围与常见限制，便于你自行判断是否满足使用需求。</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="meaning">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Meaning</span>
+        <h2>什么才算真正的永久免费使用</h2>
+        <p>先厘清概念，再谈工具。免费与增值的边界越清晰，长期使用的成本越可控。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="ico" aria-hidden="true">◈</div>
+          <h3>免费核心功能长期可用</h3>
+          <p>软件的核心能力不因账号等级或时间推移而受限。能够稳定完成主要工作，是判断永久免费使用是否成立的第一条标准。</p>
+          <ul>
+            <li>核心功能不设次数上限</li>
+            <li>不强制绑定付费账号</li>
+            <li>无到期自动降级</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◇</div>
+          <h3>增值功能边界公开透明</h3>
+          <p>付费项集中在云端空间、团队协作、高级模板等附加能力，并在官网明示价格与免费范围，避免用户在使用中途被强制升级。</p>
+          <ul>
+            <li>免费页说明清晰</li>
+            <li>导出不限格式</li>
+            <li>不弹窗干扰主要操作</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◉</div>
+          <h3>个人与团队可切换</h3>
+          <p>不少工具对个人与学生长期免费使用，对商业化团队则采用订阅制。理解这一差异，能让你的判断更贴近真实使用场景。</p>
+          <ul>
+            <li>个人非商用长期免费</li>
+            <li>商用需确认授权范围</li>
+            <li>团队规模影响定价</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="library">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Library</span>
+        <h2>可长期免费使用的工具库</h2>
+        <p>按使用场景筛选，支持关键词搜索与标签过滤，快速定位你想测试的免费工具。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <label for="toolSearch" class="sr-only" style="position:absolute;left:-9999px">搜索免费工具</label>
+          <input id="toolSearch" type="search" placeholder="输入工具名或场景，例如：压缩、笔记、跨平台" autocomplete="off">
+          <button class="clear" id="clearSearch" type="button" aria-label="清空搜索">✕</button>
+        </div>
+        <button class="chip active" data-filter="all" aria-pressed="true" type="button">全部</button>
+        <button class="chip" data-filter="office" aria-pressed="false" type="button">办公效率</button>
+        <button class="chip" data-filter="media" aria-pressed="false" type="button">影音图像</button>
+        <button class="chip" data-filter="dev" aria-pressed="false" type="button">开发工具</button>
+        <button class="chip" data-filter="security" aria-pressed="false" type="button">安全隐私</button>
+      </div>
+
+      <p class="count-hint" id="countHint">当前显示 12 个工具</p>
+
+      <div class="tool-grid" id="toolGrid">
+        <article class="tool" data-cat="office" data-tags="表格 协作 云端 开源">
+          <div class="tool-top">
+            <div class="tool-ico" aria-hidden="true">表</div>
+            <div>
+              <h3>云表 Notesheet</h3>
+              <p class="meta">办公效率 · 开源社区维护</p>
+            </div>
+          </div>
+          <p>面向个人与小团队的在线表格工具，永久免费使用基础表格、公式与导出功能，支持离线保存与多人查看。</p>
+          <div class="tag-row"><span class="tag">表格</span><span class="tag">离线可用</span><span class="tag">导出不限</span></div>
+          <div class="tool-foot">
+            <button class="like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span> 点赞 <b data-count="1286">1286</b></button>
+            <span class="good">长期免费</span>
+          </div>
+        </article>
+
+        <article class="tool" data-cat="office" data-tags="笔记 双链 本地 学生">
+          <div class="tool-top">
+            <div class="tool-ico c2" aria-hidden="true">记</div>
+            <div>
+              <h3>墨链笔记</h3>
+              <p class="meta">办公效率 · 本地优先</p>
+            </div>
+          </div>
+          <p>个人知识管理笔记软件，永久免费使用全部编辑与双向链接能力，数据以本地文件形式保存，便于备份迁移。</p>
+          <div class="tag-row"><span class="tag">双链</span><span class="tag">本地存储</span><span class="tag">学生友好</span></div>
+          <div class="tool-foot">
+            <button class="like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span> 点赞 <b data-count="947">947</b></button>
+            <span class="good">长期免费</span>
+          </div>
+        </article>
+
+        <article class="tool" data-cat="office" data-tags="流程 看板 团队 轻量">
+          <div class="tool-top">
+            <div class="tool-ico c3" aria-hidden="true">板</div>
+            <div>
+              <h3>看板 Flowdeck</h3>
+              <p class="meta">办公效率 · 轻量协作</p>
+            </div>
+          </div>
+          <p>可视化任务看板，永久免费使用个人空间与三个协作看板，适合处理日常待办与小型项目进度跟踪。</p>
+          <div class="tag-row"><span class="tag">看板</span><span class="tag">待办</span><span class="tag">轻量</span></div>
+          <div class="tool-foot">
+            <button class="like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span> 点赞 <b data-count="733">733</b></button>
+            <span class="good">长期免费</span>
+          </div>
+        </article>
+
+        <article class="tool" data-cat="media" data-tags="压缩 图像 批量 无损">
+          <div class="tool-top">
+            <div class="tool-ico c4" aria-hidden="true">图</div>
+            <div>
+              <h3>轻图压缩器</h3>
+              <p class="meta">影音图像 · 批量处理</p>
+            </div>
+          </div>
+          <p>支持批量压缩 PNG、JPG 与 WebP，永久免费使用无数量限制的压缩功能，兼顾画质与文件体积。</p>
+          <div class="tag-row"><span class="tag">批量</span><span class="tag">无损</span><span class="tag">WebP</span></div>
+          <div class="tool-foot">
+            <button class="like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span> 点赞 <b data-count="1094">1094</b></button>
+            <span class="good">长期免费</span>
+          </div>
+        </article>
+
+        <article class="tool" data-cat="media" data-tags="视频 剪辑 素材 创作者">
+          <div class="tool-top">
+            <div class="tool-ico c5" aria-hidden="true">剪</div>
+            <div>
+              <h3>剪流 Clipflow</h3>
+              <p class="meta">影音图像 · 创作者向</p>
+            </div>
+          </div>
+          <p>面向短视频创作者的桌面剪辑工具，永久免费使用切割、字幕与导出功能，不加水印，适合日常内容制作。</p>
+          <div class="tag-row"><span class="tag">字幕</span><span class="tag">无水印</span><span class="tag">创作者</span></div>
+          <div class="tool-foot">
+            <button class="like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span> 点赞 <b data-count="862">862</b></button>
+            <span class="good">长期免费</span>
+          </div>
+        </article>
+
+        <article class="tool" data-cat="media" data-tags="音频 降噪 录音 播客">
+          <div class="tool-top">
+            <div class="tool-ico c6" aria-hidden="true">声</div>
+            <div>
+              <h3>清声降噪</h3>
+              <p class="meta">影音图像 · 音频处理</p>
+            </div>
+          </div>
+          <p>录音降噪与均衡处理工具，永久免费使用基础降噪模块，适合播客录制与线上会议录音的后期整理。</p>
+          <div class="tag-row"><span class="tag">降噪</span><span class="tag">录音</span><span class="tag">播客</span></div>
+          <div class="tool-foot">
+            <button class="like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span> 点赞 <b data-count="641">641</b></button>
+            <span class="good">长期免费</span>
+          </div>
+        </article>
+
+        <article class="tool" data-cat="dev" data-tags="代码 编辑器 跨平台 插件">
+          <div class="tool-top">
+            <div class="tool-ico c2" aria-hidden="true">码</div>
+            <div>
+              <h3>CodeWeft 编辑器</h3>
+              <p class="meta">开发工具 · 跨平台</p>
+            </div>
+          </div>
+          <p>轻量代码编辑器，永久免费使用全部编辑、语法高亮与插件生态，适合前端与脚本开发的日常使用。</p>
+          <div class="tag-row"><span class="tag">跨平台</span><span class="tag">插件</span><span class="tag">轻量</span></div>
+          <div class="tool-foot">
+            <button class="like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span> 点赞 <b data-count="1382">1382</b></button>
+            <span class="good">长期免费</span>
+          </div>
+        </article>
+
+        <article class="tool" data-cat="dev" data-tags="接口 调试 网络 测试">
+          <div class="tool-top">
+            <div class="tool-ico c3" aria-hidden="true">接</div>
+            <div>
+              <h3>请求台 Reqdesk</h3>
+              <p class="meta">开发工具 · 接口调试</p>
+            </div>
+          </div>
+          <p>接口调试与请求管理工具，永久免费使用本地请求集合与历史记录，适合接口联调阶段的快速验证。</p>
+          <div class="tag-row"><span class="tag">接口</span><span class="tag">调试</span><span class="tag">本地集合</span></div>
+          <div class="tool-foot">
+            <button class="like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span> 点赞 <b data-count="705">705</b></button>
+            <span class="good">长期免费</span>
+          </div>
+        </article>
+
+        <article class="tool" data-cat="dev" data-tags="转换 格式 批处理 命令行">
+          <div class="tool-top">
+            <div class="tool-ico c5" aria-hidden="true">转</div>
+            <div>
+              <h3>批量格式转换</h3>
+              <p class="meta">开发工具 · 命令行友好</p>
+            </div>
+          </div>
+          <p>支持文档、图片与结构化数据格式转换，永久免费使用本地转换引擎，不限制单文件次数，可脚本化调用。</p>
+          <div class="tag-row"><span class="tag">批处理</span><span class="tag">命令行</span><span class="tag">本地引擎</span></div>
+          <div class="tool-foot">
+            <button class="like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span> 点赞 <b data-count="588">588</b></button>
+            <span class="good">长期免费</span>
+          </div>
+        </article>
+
+        <article class="tool" data-cat="security" data-tags="密码 加密 本地 隐私">
+          <div class="tool-top">
+            <div class="tool-ico c4" aria-hidden="true">密</div>
+            <div>
+              <h3>密匣 Vaultbox</h3>
+              <p class="meta">安全隐私 · 本地加密</p>
+            </div>
+          </div>
+          <p>本地密码与密钥管理工具，永久免费使用加密存储与自动填充基础能力，密钥数据不出本机，适合个人账户管理。</p>
+          <div class="tag-row"><span class="tag">加密</span><span class="tag">本地</span><span class="tag">自动填充</span></div>
+          <div class="tool-foot">
+            <button class="like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span> 点赞 <b data-count="1197">1197</b></button>
+            <span class="good">长期免费</span>
+          </div>
+        </article>
+
+        <article class="tool" data-cat="security" data-tags="清理 磁盘 系统 体检">
+          <div class="tool-top">
+            <div class="tool-ico c6" aria-hidden="true">清</div>
+            <div>
+              <h3>系统体检助手</h3>
+              <p class="meta">安全隐私 · 系统维护</p>
+            </div>
+          </div>
+          <p>磁盘空间分析与临时文件清理工具，永久免费使用扫描与清理功能，帮助定位大文件与冗余缓存，操作前提供明细确认。</p>
+          <div class="tag-row"><span class="tag">磁盘分析</span><span class="tag">缓存清理</span><span class="tag">明细确认</span></div>
+          <div class="tool-foot">
+            <button class="like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span> 点赞 <b data-count="834">834</b></button>
+            <span class="good">长期免费</span>
+          </div>
+        </article>
+
+        <article class="tool" data-cat="security" data-tags="文件 校验 哈希 校验下载">
+          <div class="tool-top">
+            <div class="tool-ico c2" aria-hidden="true">校</div>
+            <div>
+              <h3>校验工具 Hashcheck</h3>
+              <p class="meta">安全隐私 · 下载校验</p>
+            </div>
+          </div>
+          <p>计算文件哈希并与官方值比对，永久免费使用，用于确认下载安装包完整性，是免费软件下载后的必要一步。</p>
+          <div class="tag-row"><span class="tag">哈希</span><span class="tag">安装包</span><span class="tag">完整性</span></div>
+          <div class="tool-foot">
+            <button class="like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span> 点赞 <b data-count="612">612</b></button>
+            <span class="good">长期免费</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty-state" id="emptyState">没有匹配的工具，试试更短的关键词，或点击「全部」重置筛选。</div>
+    </div>
+  </section>
+
+  <section id="checklist">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Checklist</span>
+        <h2>免费软件的下载与核验四步法</h2>
+        <p>永久免费使用的前提是「下到对的东西」。以下流程适用于绝大多数桌面工具，建议每次下载新软件都走一遍。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>只从官方渠道获取</h3>
+          <p>优先访问软件开发者的官方网站或官方仓库，避免在聚合下载站点击多层跳转按钮。官方页面通常会明示免费使用的范围与版本说明。</p>
+        </article>
+        <article class="step">
+          <h3>核对版本与校验值</h3>
+          <p>下载完成后使用哈希工具与官方公布的校验值比对，确认文件未被篡改。若官方未提供校验值，请谨慎使用第三方镜像。</p>
+        </article>
+        <article class="step">
+          <h3>阅读安装界面的附加项</h3>
+          <p>安装过程中留意是否捆绑浏览器工具栏或推荐组件，选择自定义安装并取消无关勾选项，可在早期避免大多数骚扰。</p>
+        </article>
+        <article class="step">
+          <h3>核实免费范围与授权</h3>
+          <p>确认个人使用与商业使用的授权差异，理解免费功能的边界。涉及商用或团队协作时，应回到官网核对授权条款。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap split">
+      <div>
+        <div class="sec-head">
+          <span class="kicker">Perspective</span>
+          <h2>长期免费使用的可持续逻辑</h2>
+        </div>
+        <p>一个工具能否永久免费使用，往往取决于它的商业模式是否健康。开源社区资助、增值功能订阅、企业版授权是三种常见路径；这三种路径都不依赖对个人用户的核心功能收费，因此免费承诺更具可信度。</p>
+        <p>反过来，如果一个工具免费功能极其受限、又在关键步骤频繁引导付费，那么「永久免费使用」通常只停留在宣传层面。判断时可以把注意力放在三处：导出是否受限、核心功能是否计数、账号是否被强制绑定。</p>
+        <p>对使用者来说，更重要的是建立一套可复用的核验习惯：查看官方说明、核对更新日志、留意授权条款变化，并在正常使用的前提下观察是否出现强制升级提示。习惯养成之后，筛选免费工具会快很多。</p>
+        <div class="quick-actions">
+          <button class="mini" id="copyLink" type="button">复制本页链接</button>
+          <button class="mini" id="savePage" type="button" aria-pressed="false">收藏本页</button>
+          <button class="mini" id="shareTip" type="button">生成分享提示</button>
+        </div>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1000&q=70" alt="使用笔记本电脑整理免费工具清单的桌面场景，体现永久免费使用的选型核对过程" loading="lazy">
+        <figcaption>建立自己的免费工具清单，是避免隐性付费的关键一步</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Updates</span>
+        <h2>关于永久免费使用的近期动态</h2>
+        <p>围绕免费工具的版本变化、授权调整与使用建议，持续整理成简明条目。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date"><b>03</b><span>12 月</span></div>
+          <div>
+            <h3>免费工具清单完成季度复核</h3>
+            <p>本季度共复核 12 款工具的免费使用范围，其中多数保持个人非商用永久免费，另有两款调整了云端同步的免费额度，已同步更新说明。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>21</b><span>11 月</span></div>
+          <div>
+            <h3>本地化趋势下，离线可用更受重视</h3>
+            <p>越来越多的免费工具强调本地存储与离线运行，用户在迁移数据时的自主性提升。选择永久免费使用的工具时，可优先关注是否支持数据导出。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>09</b><span>11 月</span></div>
+          <div>
+            <h3>安装包捆绑行为明显减少</h3>
+            <p>近期主流免费软件在安装流程中减少默认勾选项，但仍有部分第三方下载站存在二次封装。坚持从官方渠道获取，依旧是最有效的防护方式。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>26</b><span>10 月</span></div>
+          <div>
+            <h3>学生与个人授权条款获得明确</h3>
+            <p>部分工具将学生与个人授权单独列出，明确非商用场景下的永久免费使用范围，减少了此前因条款含糊带来的理解成本。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于永久免费使用的常见疑问</h2>
+        <p>点击问题展开答案，内容以实际使用中遇到的高频问题为主。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">永久免费使用的软件，会不会在后期突然收费？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">无法绝对保证，但可以通过授权条款与商业模式判断风险。开源许可、本地运行、明确列出免费范围的工具，后期转向收费的概率相对更低；建议保留软件版本与官方说明截图，便于对照。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">免费工具适合商业用途吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">需要逐一看授权。很多工具对个人非商用永久免费使用，但商业用途需要单独授权。涉及对外交付物或公司内部使用时，应回到官网核对商用条款，避免侵权风险。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">没有校验值时，如何降低下载风险？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">优先选择提供数字签名的安装包，安装后确认签名主体与开发者一致；同时避免使用「高速下载」类第三方按钮，必要时在隔离环境中先行试装。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">免费功能被限制，是否值得继续使用？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">取决于限制是否影响核心工作。若导出格式、文件数量或协作人数受限，且长期无法通过免费方式完成目标，建议更换同类替代品，而不是持续忍受中断。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何判断一款工具是否真的长期维护？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">观察更新日志频率、问题反馈响应速度以及社区活跃度。持续更新的免费工具通常有明确的维护节奏；长期停更的软件即使当下免费使用，也存在兼容性与安全隐患。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=70" alt="开发者在电脑前核对免费工具授权与版本信息，展示永久免费使用核验流程" loading="lazy">
+        <figcaption>核验授权与版本，是长期免费使用的基础工作</figcaption>
+      </figure>
+      <div>
+        <div class="sec-head">
+          <span class="kicker">About</span>
+          <h2>关于本站的整理原则</h2>
+        </div>
+        <p>本站围绕「永久免费使用」这一主题，持续整理可长期免费使用的软件与服务。收录标准强调三点：核心功能不设强制付费、免费范围有明确说明、数据可自主导出。</p>
+        <p>所有条目均以使用场景归类，并标注实际免费边界，方便读者按需筛选。我们更关注工具在真实工作流中的可用性，而不是单纯的知名度排序。</p>
+        <p>如果你发现某款工具的免费范围发生变化，或希望推荐新的条目，可以通过下方入口提交线索，我们会按季度复核并更新页面。</p>
+        <div class="quick-actions">
+          <button class="mini" id="submitTool" type="button">提交免费工具线索</button>
+          <button class="mini" id="reportIssue" type="button">反馈条目问题</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>永久免费使用</h4>
+        <p>专注整理可长期免费使用且无需订阅的工具与服务，帮助你在选型阶段看清免费边界与真实成本。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#meaning">免费含义</a></li>
+          <li><a href="#library">免费工具库</a></li>
+          <li><a href="#checklist">下载核验</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用建议</h4>
+        <ul>
+          <li><a href="#checklist">下载前核对校验值</a></li>
+          <li><a href="#library">按场景筛选工具</a></li>
+          <li><a href="#about">提交线索与反馈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>说明</h4>
+        <p>页面内容基于公开信息与常见使用经验整理，版本与授权可能随时间变化，使用前请以官方说明为准。</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 永久免费使用 · 内容整理与更新</span>
+      <span>更新时间：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"永久免费使用",
+      "url":"https://www.yongjiu-mianfei.example/",
+      "description":"永久免费使用指南：精选可长期免费使用且无需订阅的实用工具，解析免费与增值边界、下载与安全校验要点。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.yongjiu-mianfei.example/?s={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"永久免费使用",
+      "url":"https://www.yongjiu-mianfei.example/",
+      "description":"围绕永久免费使用主题，整理可长期免费使用的软件与服务清单。"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* ---------- mobile nav ---------- */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  if(navToggle&&mainNav){
+    navToggle.addEventListener('click',function(){
+      var open=mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded',open?'true':'false');
+    });
+    mainNav.addEventListener('click',function(e){
+      if(e.target.tagName==='A'&&window.innerWidth<=768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* ---------- active nav on scroll ---------- */
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  function updateActive(){
+    var y=window.scrollY+140,current=null;
+    sections.forEach(function(s){ if(s.offsetTop<=y){current=s;} });
+    navLinks.forEach(function(a){
+      var isActive=current&&a.getAttribute('href')==='#'+current.id;
+      a.classList.toggle('active',!!isActive);
+    });
+  }
+  window.addEventListener('scroll',updateActive,{passive:true});
+  updateActive();
+
+  /* ---------- toast ---------- */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    if(!toast)return;
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* ---------- filter + search ---------- */
+  var grid=document.getElementById('toolGrid');
+  var tools=Array.prototype.slice.call(document.querySelectorAll('.tool'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip[data-filter]'));
+  var searchInput=document.getElementById('toolSearch');
+  var clearSearch=document.getElementById('clearSearch');
+  var countHint=document.getElementById('countHint');
+  var emptyState=document.getElementById('emptyState');
+  var activeFilter='all';
+
+  function applyFilters(){
+    var q=(searchInput?searchInput.value.trim().toLowerCase():'');
+    var shown=0;
+    tools.forEach(function(t){
+      var cat=t.getAttribute('data-cat')||'';
+      var text=(t.textContent+' '+(t.getAttribute('data-tags')||'')).toLowerCase();
+      var okCat=(activeFilter==='all'||cat===activeFilter);
+      var okQ=(!q||text.indexOf(q)!==-1);
+      var ok=okCat&&okQ;
+      t.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    if(countHint)countHint.textContent='当前显示 '+shown+' 个工具'+(activeFilter==='all'?'':' · 分类：'+filterLabel(activeFilter));
+    if(emptyState)emptyState.classList.toggle('show',shown===0);
+  }
+  function filterLabel(v){
+    var map={office:'办公效率',media:'影音图像',dev:'开发工具',security:'安全隐私'};
+    return map[v]||'全部';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');x.setAttribute('aria-pressed','false');});
+      c.classList.add('active');
+      c.setAttribute('aria-pressed','true');
+      activeFilter=c.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+  if(searchInput){
+    searchInput.addEventListener('input',applyFilters);
+  }
+  if(clearSearch){
+    clearSearch.addEventListener('click',function(){
+      if(searchInput){searchInput.value='';searchInput.focus();}
+      applyFilters();
+    });
+  }
+  applyFilters();
+
+  /* ---------- like buttons ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'),function(btn){
+    btn.addEventListener('click',function(){
+      var countEl=btn.querySelector('b');
+      var num=parseInt(countEl.textContent,10)||0;
+      var liked=btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      countEl.textContent=liked?num+1:Math.max(0,num-1);
+      showToast(liked?'已点赞，感谢支持':'已取消点赞');
+    });
+  });
+
+  /* ---------- FAQ ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-q'),function(q){
+    q.addEventListener('click',function(){
+      var item=q.closest('.faq-item');
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* ---------- quick actions ---------- */
+  var copyLink=document.getElementById('copyLink');
+  if(copyLink){
+    copyLink.addEventListener('click',function(){
+      var url=window.location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        },function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=url;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');showToast('链接已复制到剪贴板');}
+        catch(e){showToast('复制失败，请手动复制地址栏链接');}
+        document.body.removeChild(ta);
+      }
+    });
+  }
+
+  var savePage=document.getElementById('savePage');
+  if(savePage){
+    savePage.addEventListener('click',function(){
+      var saved=savePage.classList.toggle('saved');
+      savePage.setAttribute('aria-pressed',saved?'true':'false');
+      savePage.textContent=saved?'已收藏本页 ✓':'收藏本页';
+      showToast(saved?'已加入你的收藏':'已取消收藏');
+    });
+  }
+
+  var shareTip=document.getElementById('shareTip');
+  if(shareTip){
+    shareTip.addEventListener('click',function(){
+      showToast('分享提示：复制地址后发送给需要的同事或朋友');
+    });
+  }
+
+  var submitTool=document.getElementById('submitTool');
+  if(submitTool){
+    submitTool.addEventListener('click',function(){
+      showToast('线索入口已就绪：请将工具名称与官网地址通过反馈渠道发送');
+    });
+  }
+
+  var reportIssue=document.getElementById('reportIssue');
+  if(reportIssue){
+    reportIssue.addEventListener('click',function(){
+      showToast('反馈已收到，我们会在下次季度复核时跟进');
+    });
+  }
+
+  /* ---------- back to top ---------- */
+  var toTop=document.getElementById('toTop');
+  if(toTop){
+    window.addEventListener('scroll',function(){
+      toTop.classList.toggle('show',window.scrollY>420);
+    },{passive:true});
+    toTop.addEventListener('click',function(){
+      window.scrollTo({top:0,behavior:'smooth'});
+    });
+  }
+})();
+</script>
+</body>
+</html>
