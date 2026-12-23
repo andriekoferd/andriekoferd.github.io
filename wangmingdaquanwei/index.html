@@ -1,0 +1,828 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>网名大全_好听网名推荐_个性昵称精选</title>
+<meta name="description" content="网名大全提供好听、个性、有寓意的网名推荐，涵盖古风、文艺、英文、情侣、游戏等多类昵称，附命名思路与灵感解析，帮你快速找到专属网名。">
+<meta name="keywords" content="网名大全,好听网名,个性昵称,网名推荐,英文网名,情侣网名">
+<link rel="canonical" href="https://www.wangmingdaquan.example/">
+<style>
+:root{
+  --primary:#3b5cff;
+  --primary-deep:#22349b;
+  --primary-soft:#eaeefe;
+  --accent:#ff7a59;
+  --ink:#1b2033;
+  --ink-2:#4a5169;
+  --ink-3:#7c8399;
+  --line:#e2e6f3;
+  --bg:#f6f8ff;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(34,52,155,.08);
+  --shadow-lg:0 18px 50px rgba(34,52,155,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul,ol{margin:0;padding:0;list-style:none}
+button{font-family:inherit;cursor:pointer}
+h1,h2,h3{line-height:1.3;margin:0}
+h2{font-size:clamp(1.4rem,2.6vw,2.05rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.28rem)}
+p{margin:0 0 .9em}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--primary);color:#fff}
+
+/* ---------- 顶部 ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.9);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1.2rem;padding:.7rem 0}
+.logo{
+  font-size:1.22rem;font-weight:800;letter-spacing:.02em;
+  color:var(--primary-deep);display:flex;align-items:center;gap:.5rem;flex:none;
+}
+.logo::before{
+  content:"";width:.72rem;height:.72rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  box-shadow:0 0 0 4px var(--primary-soft);
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.15rem;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.5rem .85rem;border-radius:10px;
+  font-size:.95rem;color:var(--ink-2);font-weight:500;transition:.2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--primary-soft);color:var(--primary-deep)}
+.nav a.active{color:var(--primary);background:var(--primary-soft)}
+.search-box{display:flex;align-items:center;gap:.4rem;flex:none}
+.search-box input{
+  width:11.5rem;padding:.5rem .8rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.9rem;background:#fff;color:var(--ink);transition:.2s;
+}
+.search-box input:focus{border-color:var(--primary);box-shadow:0 0 0 3px var(--primary-soft);outline:none}
+.menu-btn{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .7rem;font-size:.95rem;color:var(--ink-2);
+}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(59,92,255,.16),transparent 60%),
+    radial-gradient(700px 380px at 92% 0%,rgba(255,122,89,.14),transparent 62%),
+    linear-gradient(180deg,#ffffff,var(--bg));
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,4vw,3rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.2rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  font-size:.82rem;font-weight:700;color:var(--primary-deep);
+  background:var(--primary-soft);padding:.35rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3rem);letter-spacing:-.01em}
+.hero h1 span{color:var(--primary)}
+.hero p.lead{font-size:clamp(.98rem,1.5vw,1.1rem);color:var(--ink-2);margin-top:1rem;max-width:38rem}
+.hero-cta{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.5rem}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:12px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;transition:.22s;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 22px rgba(59,92,255,.3)}
+.btn-primary:hover{background:var(--primary-deep);transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--primary-deep)}
+.btn-ghost:hover{border-color:var(--primary);background:var(--primary-soft)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:24px;box-shadow:var(--shadow-lg);aspect-ratio:4/3;object-fit:cover;width:100%}
+.float-card{
+  position:absolute;bottom:-1.1rem;left:-1.1rem;background:#fff;border-radius:16px;
+  padding:.85rem 1.1rem;box-shadow:var(--shadow-lg);border:1px solid var(--line);
+}
+.float-card strong{display:block;color:var(--primary);font-size:1.35rem;line-height:1.2}
+.float-card span{font-size:.8rem;color:var(--ink-3)}
+.stats{display:flex;gap:clamp(1rem,3vw,2.6rem);flex-wrap:wrap;margin-top:2.4rem;padding-top:1.4rem;border-top:1px dashed var(--line)}
+.stats div strong{display:block;font-size:clamp(1.2rem,2.2vw,1.7rem);color:var(--primary-deep)}
+.stats div span{font-size:.84rem;color:var(--ink-3)}
+
+/* ---------- 通用 section ---------- */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.sec-head{max-width:46rem;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.sec-head .tag{font-size:.82rem;font-weight:800;color:var(--accent);letter-spacing:.12em;text-transform:uppercase}
+.sec-head h2{margin:.35rem 0 .7rem}
+.sec-head p{color:var(--ink-2);margin:0}
+
+.section-alt{background:#fff;border-block:1px solid var(--line)}
+
+/* ---------- 分类标签 / 筛选 ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary)}
+.chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff;box-shadow:0 6px 16px rgba(59,92,255,.26)}
+
+/* ---------- 卡片网格 ---------- */
+.grid{display:grid;gap:clamp(1rem,2vw,1.5rem)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem 1.2rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:rgba(59,92,255,.35)}
+.card .kicker{font-size:.76rem;font-weight:800;color:var(--primary);letter-spacing:.08em;margin-bottom:.5rem;display:block}
+.card h3{margin-bottom:.55rem}
+.card p{color:var(--ink-2);font-size:.93rem;margin-bottom:1rem}
+.card .example{
+  font-size:.9rem;color:var(--primary-deep);background:var(--primary-soft);
+  border-radius:10px;padding:.55rem .75rem;margin-bottom:1rem;font-weight:600;
+}
+.card-foot{
+  margin-top:auto;display:flex;align-items:center;justify-content:space-between;
+  gap:.6rem;padding-top:.8rem;border-top:1px dashed var(--line);
+}
+.like-btn,.fav-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);border-radius:999px;padding:.32rem .75rem;font-size:.82rem;transition:.2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--primary);color:var(--primary)}
+.like-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.fav-btn.faved{background:var(--primary);border-color:var(--primary);color:#fff}
+.no-result{
+  display:none;text-align:center;color:var(--ink-3);padding:2rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+.no-result.show{display:block}
+
+/* ---------- 命名方法列表 ---------- */
+.method-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(1rem,2.4vw,1.8rem)}
+.method{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.35rem 1.3rem;box-shadow:var(--shadow);
+}
+.method .num{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:2.1rem;height:2.1rem;border-radius:50%;background:var(--primary-soft);
+  color:var(--primary-deep);font-weight:800;font-size:.88rem;margin-bottom:.7rem;
+}
+.method p{color:var(--ink-2);font-size:.94rem;margin:0}
+
+/* ---------- 图文双栏 ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.split img{border-radius:22px;box-shadow:var(--shadow-lg);width:100%;aspect-ratio:5/4;object-fit:cover}
+.split ul{margin-top:1rem;display:grid;gap:.55rem}
+.split li{
+  position:relative;padding-left:1.5rem;color:var(--ink-2);font-size:.95rem;
+}
+.split li::before{
+  content:"";position:absolute;left:0;top:.62em;width:.55rem;height:.55rem;
+  border-radius:50%;background:linear-gradient(135deg,var(--primary),var(--accent));
+}
+
+/* ---------- 名帖 / 榜单 ---------- */
+.rank{display:grid;gap:.8rem;counter-reset:rk}
+.rank li{
+  display:flex;gap:1rem;align-items:flex-start;background:#fff;
+  border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;transition:.22s;
+}
+.rank li:hover{border-color:var(--primary);box-shadow:var(--shadow)}
+.rank li::before{
+  counter-increment:rk;content:counter(rk);
+  flex:none;width:2rem;height:2rem;border-radius:10px;display:flex;align-items:center;justify-content:center;
+  background:var(--primary-soft);color:var(--primary-deep);font-weight:800;font-size:.9rem;
+}
+.rank h3{font-size:1rem;margin-bottom:.25rem}
+.rank p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* ---------- 收藏夹条 ---------- */
+.fav-bar{
+  display:flex;align-items:center;gap:1rem;flex-wrap:wrap;
+  background:linear-gradient(120deg,var(--primary-deep),var(--primary));
+  color:#fff;border-radius:var(--radius);padding:1.2rem 1.4rem;margin-top:1.6rem;
+}
+.fav-bar strong{font-size:1rem}
+.fav-bar span{font-size:.88rem;opacity:.88}
+.fav-bar .count{
+  margin-left:auto;background:rgba(255,255,255,.18);border-radius:999px;
+  padding:.3rem .9rem;font-weight:800;font-size:.9rem;
+}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.65rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;
+  transition:.2s;
+}
+.faq details[open]{border-color:var(--primary);box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;padding:.95rem 0;font-weight:700;font-size:.98rem;list-style:none;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";font-size:1.25rem;color:var(--primary);font-weight:700;transition:.2s;
+}
+.faq details[open] summary::after{content:"−"}
+.faq .ans{padding:0 0 1rem;color:var(--ink-2);font-size:.94rem}
+.faq .ans p:last-child{margin-bottom:0}
+
+/* ---------- 订阅 / 互动 ---------- */
+.subscribe{
+  background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(1.5rem,4vw,2.6rem);
+  box-shadow:var(--shadow-lg);text-align:center;
+}
+.subscribe h2{margin-bottom:.6rem}
+.subscribe p{color:var(--ink-2);max-width:34rem;margin-inline:auto}
+.sub-form{
+  display:flex;gap:.6rem;flex-wrap:wrap;justify-content:center;margin-top:1.4rem;
+}
+.sub-form input{
+  flex:1 1 16rem;max-width:22rem;padding:.72rem 1rem;border-radius:12px;
+  border:1px solid var(--line);font-size:.95rem;color:var(--ink);
+}
+.sub-form input:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px var(--primary-soft)}
+
+/* ---------- Toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.2rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+  transition:.28s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- 回到顶部 ---------- */
+.to-top{
+  position:fixed;right:1.4rem;bottom:1.6rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--primary);color:#fff;font-size:1.1rem;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:.28s;z-index:100;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--primary-deep)}
+
+/* ---------- 页脚 ---------- */
+.site-footer{background:var(--ink);color:#c9cfe4;padding:clamp(2.2rem,5vw,3.4rem) 0 1.5rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.96rem;margin-bottom:.85rem}
+.site-footer a{color:#c9cfe4;font-size:.9rem;display:block;padding:.22rem 0;transition:.2s}
+.site-footer a:hover{color:#fff;padding-left:.25rem}
+.site-footer p{font-size:.9rem;color:#9aa3c0}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.83rem;color:#8b93b2;
+}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-btn{display:inline-block;margin-left:auto;order:3}
+  .nav{order:4;flex-basis:100%;margin-left:0}
+  .nav ul{
+    display:none;flex-direction:column;gap:.2rem;padding:.5rem 0 .3rem;
+  }
+  .nav.open ul{display:flex}
+  .nav a{padding:.6rem .8rem}
+  .header-inner{flex-wrap:wrap;gap:.6rem}
+  .search-box{order:2;margin-left:auto}
+  .search-box input{width:9.5rem}
+  .grid-3,.grid-2,.method-grid,.split{grid-template-columns:1fr}
+  .split{gap:1.4rem}
+  .float-card{position:static;margin-top:.9rem;display:inline-block}
+  .fav-bar .count{margin-left:0}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+}
+@media (max-width:420px){
+  .search-box input{width:7.2rem}
+  .stats{gap:1.2rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo">网名大全</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#styles" class="nav-link">命名风格</a></li>
+        <li><a href="#method">取名方法</a></li>
+        <li><a href="#rank">热门榜单</a></li>
+        <li><a href="#mistake">常见误区</a></li>
+        <li><a href="#faq">问答</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索网名</label>
+      <input id="searchInput" type="search" placeholder="搜索网名或风格…" autocomplete="off">
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">网名灵感库 · 持续更新</span>
+        <h1 id="heroTitle">网名大全：为每个社交身份找到一个<span>恰到好处</span>的名字</h1>
+        <p class="lead">从古风诗意到极简冷淡，从英文谐音到情侣成对，这里汇集了不同风格的网名推荐与命名思路。无论你是想换掉用了五年的旧昵称，还是为新账号挑选第一印象，都能在这份网名大全里找到可借鉴的灵感。</p>
+        <div class="hero-cta">
+          <a href="#styles" class="btn btn-primary">浏览网名风格</a>
+          <a href="#method" class="btn btn-ghost">看取名方法</a>
+        </div>
+        <div class="stats">
+          <div><strong>12 类</strong><span>网名风格分类</span></div>
+          <div><strong>1800+</strong><span>精选网名示例</span></div>
+          <div><strong>每周</strong><span>更新流行趋势</span></div>
+          <div><strong>2 分钟</strong><span>平均找到灵感</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=70" alt="桌面上的笔记本电脑与笔记本，用于构思个性化网名" loading="lazy">
+        <figcaption class="float-card">
+          <strong>今日灵感</strong>
+          <span>「山有扶苏」「雾里看鹿」「第二页月亮」</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section-alt" id="styles" aria-labelledby="stylesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Style Library</span>
+        <h2 id="stylesTitle">按风格浏览网名大全</h2>
+        <p>不同的场景需要不同的网名气质。点击下方标签筛选，或直接输入关键词，页面会即时给出匹配的昵称方向。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="网名风格筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="gu" aria-pressed="false">古风</button>
+        <button class="chip" data-filter="wen" aria-pressed="false">文艺</button>
+        <button class="chip" data-filter="jian" aria-pressed="false">极简</button>
+        <button class="chip" data-filter="en" aria-pressed="false">英文</button>
+        <button class="chip" data-filter="qing" aria-pressed="false">情侣</button>
+        <button class="chip" data-filter="you" aria-pressed="false">游戏</button>
+      </div>
+
+      <div class="grid grid-3" id="cardGrid">
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的网名，换个关键词试试，比如「月亮」「温柔」「猫」。</p>
+    </div>
+  </section>
+
+  <section id="method" aria-labelledby="methodTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Naming Method</span>
+        <h2 id="methodTitle">六个实用的网名构思方法</h2>
+        <p>好网名往往不是凭空想出来的，而是从一个具体的画面、情绪或意象推演而来。下面六种方法覆盖了大部分好听的网名来源。</p>
+      </div>
+      <div class="method-grid">
+        <article class="method">
+          <span class="num">01</span>
+          <h3>从具体意象出发</h3>
+          <p>先想一个能立刻浮现在脑海里的画面，比如「黄昏的操场」「雨后的旧书店」「开往春天的车」。把画面浓缩成两到四个字，再调整语序，往往就能得到一个有故事感的网名。意象型网名在网名大全里最耐看，也不容易撞名。</p>
+        </article>
+        <article class="method">
+          <span class="num">02</span>
+          <h3>选取核心字加修饰</h3>
+          <p>挑一个代表你性格或偏好的核心字，例如「慢」「轻」「野」「鹿」「屿」，再配合时间、方位、颜色等修饰词，如「慢半拍」「轻舟过」「野风集」「屿见你」。这种组合方式产物丰富，适合批量生成候选。</p>
+        </article>
+        <article class="method">
+          <span class="num">03</span>
+          <h3>化用诗句但只取片段</h3>
+          <p>直接搬用整句古诗容易显得刻意，取其中两个字或一个小片段再重组，反而更自然。比如从「疏影横斜水清浅」取意境得到「疏影」，从「月落乌啼霜满天」取氛围得到「月落时分」。这是古风网名最常用也最稳妥的路径。</p>
+        </article>
+        <article class="method">
+          <span class="num">04</span>
+          <h3>保留读音，替换字形</h3>
+          <p>先确定一个读起来顺口的音节组合，再换用相近读音的字。比如把「安静」换成「安井」，把「微凉」换成「薇凉」。这种方法能在保持辨识度的同时增加独特性，适合想要网名好听又不想太常见的用户。</p>
+        </article>
+        <article class="method">
+          <span class="num">05</span>
+          <h3>英文名叠加数字或符号</h3>
+          <p>英文网名的关键在于简短、易读、易记。选一个两到三个音节的英文单词，搭配出生年份、幸运数字或极简符号，例如「Luna_07」「Miro·」这一类结构，在跨平台注册时更不容易被占用。</p>
+        </article>
+        <article class="method">
+          <span class="num">06</span>
+          <h3>情侣网名对称设计</h3>
+          <p>成对网名不宜太甜腻，更适合用「同一意象的两个侧面」来设计，例如「南风」与「北巷」、「半盏」与「余温」。「雾起时」对应「雾散时」也是常见处理方式，两边字数一致、句式对称，视觉上更协调。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt" id="rank" aria-labelledby="rankTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Hot List</span>
+        <h2 id="rankTitle">近期人气较高的网名方向</h2>
+        <p>以下方向来自各平台注册活跃度与讨论热度，反映的是大众对网名大全的偏好变化。</p>
+      </div>
+      <ol class="rank">
+        <li>
+          <div>
+            <h3>自然意象型持续走热</h3>
+            <p>带有植物、天气、山水元素的网名依旧占据主流。「山茶」「云栖」「听雨」这类两字或三字网名，兼具画面感与留白感，是网名大全中检索量稳定的类别。</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>「慢生活」气质昵称增多</h3>
+            <p>「慢半拍」「午后三点」「不赶时间」等表达松弛感的网名明显增加，反映用户希望通过昵称传递更从容的生活态度。</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>中英混搭的极简表达</h3>
+            <p>用英文单词配中文短句，或用缩写加符号的组合形式，在年轻用户中接受度更高，重点是保持整体长度不超过九个字符。</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>功能性网名需求上升</h3>
+            <p>游戏玩家和内容创作者更偏好便于搜索、便于记忆的网名，通常控制在四到六个字符内，并避免生僻字与复杂的特殊符号。</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>复姓化与复古感回归</h3>
+            <p>类似「苏婉」「沈知意」的复姓式昵称重新受到关注，音韵流畅、书写美观，带有淡淡的年代感与故事感。</p>
+          </div>
+        </li>
+      </ol>
+
+      <div class="fav-bar" aria-live="polite">
+        <div>
+          <strong>我的网名收藏夹</strong><br>
+          <span>点击卡片上的「收藏」即可加入，方便稍后回来挑选。</span>
+        </div>
+        <span class="count" id="favCount">已收藏 0 个</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="mistake" aria-labelledby="mistakeTitle">
+    <div class="wrap split">
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1200&q=70" alt="在笔记本上手写记录网名灵感与备选方案" loading="lazy">
+      </figure>
+      <div>
+        <div class="sec-head" style="margin-bottom:1rem">
+          <span class="tag">Avoid Pitfalls</span>
+          <h2 id="mistakeTitle">挑选网名时常见的四个误区</h2>
+          <p>网名大全里的例子看着都好听，真正落到自己身上却容易踩坑。提前避开这些问题，能省掉反复修改的麻烦。</p>
+        </div>
+        <ul>
+          <li><strong>堆砌生僻字：</strong>为了独特感使用大量生僻字，结果别人念不出来、搜不到，反而降低了传播效率。</li>
+          <li><strong>长度失控：</strong>超过十个字符的网名在小尺寸界面上容易被截断，建议控制在四到六个汉字。</li>
+          <li><strong>符号过度：</strong>过多装饰性符号在不同平台显示效果不一，还可能触发注册限制。</li>
+          <li><strong>与真实身份冲突：</strong>职业账号使用过于随意的昵称，或私人账号使用过于正式的职称，都会削弱账号给人的整体印象。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt" aria-labelledby="adviceTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Practical Advice</span>
+        <h2 id="adviceTitle">不同场景下的网名选择建议</h2>
+        <p>网名不只是一个称呼，它还承担着自己介绍、内容定位和社交印象的功能。场景不同，取舍的标准也不同。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <span class="kicker">社交平台</span>
+          <h3>轻表达、重语感</h3>
+          <p>社交场景里，网名承担的是第一印象。建议优先考虑读起来顺口、看一遍就能记住的名字。「一颗西柚」「夏夜未央」「林间小径」这类带有生活气息的网名，比刻意追求深刻更容易拉近距离。</p>
+          <div class="example">示例：一颗西柚 · 夏夜未央 · 林间小径</div>
+        </article>
+        <article class="card">
+          <span class="kicker">内容创作</span>
+          <h3>便于识别与搜索</h3>
+          <p>创作者需要网名具备品牌属性。建议统一使用同一个名字跨平台发布，避免频繁更换。可以在网名大全中选择一个中性、专业、不带时效性的词，再配合固定的头像与封面形成记忆点。</p>
+          <div class="example">示例：纸上的光 · 慢读计划 · 城市观察簿</div>
+        </article>
+        <article class="card">
+          <span class="kicker">游戏场景</span>
+          <h3>短促、有节奏感</h3>
+          <p>游戏昵称通常在列表里小字显示，因此越短越好记。「夜行」「孤灯」「拾柒」这类两到三字的网名，在榜单与组队界面里辨识度最高，也方便队友快速喊出。</p>
+          <div class="example">示例：夜行 · 孤灯 · 拾柒</div>
+        </article>
+        <article class="card">
+          <span class="kicker">情侣与好友</span>
+          <h3>成对但不过分甜</h3>
+          <p>成对网名的核心是「呼应」而不是「重复」。同一意象的两端、同一时间的两个瞬间，往往比直白的示爱表达更耐看，也更适合长期使用。</p>
+          <div class="example">示例：南风与北巷 · 半盏与余温</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faqTitle">关于网名大全的常见问答</h2>
+        <p>以下是使用者在挑选网名时最常提出的几个问题，点击即可展开查看解答。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>网名用生僻字会不会更有辨识度？</summary>
+          <div class="ans"><p>辨识度和可读性是两回事。生僻字确实能降低撞名概率，但代价是别人念不出、搜不到、记不住。除非你非常看重独特性，否则更推荐使用常见字组合出的少见的词序，例如「屿舟」「迟见」，既有画面感又不增加沟通成本。</p></div>
+        </details>
+        <details>
+          <summary>网名应该固定在几个字比较合适？</summary>
+          <div class="ans"><p>综合各平台的显示宽度与记忆成本，四到六个汉字是最通用的区间；两到三字适合游戏与短评场景；八个字以上更适合作为简介而非昵称。在网名大全里筛选时，可以先按字数缩小范围，再做二次挑选。</p></div>
+        </details>
+        <details>
+          <summary>如何判断一个网名是否适合长期使用？</summary>
+          <div class="ans"><p>可以用三个问题自测：三年后看到它会不会觉得尴尬；是否方便别人在语音场合自然喊出来；是否容易被误读或产生负面联想。三个问题都能通过，基本就适合长期使用。</p></div>
+        </details>
+        <details>
+          <summary>同一账号在不同平台要不要用同一个网名？</summary>
+          <div class="ans"><p>如果没有撞名，建议尽量统一。统一网名有助于形成跨平台记忆，也方便朋友从其他渠道找到你。若某个平台已被占用，可以采用「主名+后缀」的方式处理，比如在英文名后加出生年份。</p></div>
+        </details>
+        <details>
+          <summary>网名大全里的示例可以直接使用吗？</summary>
+          <div class="ans"><p>可以直接使用，但建议做一处小改动，例如替换其中一个字、调整语序或加入数字后缀。这样既保留了原本的意境，也能提升独特性，避免与大量使用者完全重名。</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt" aria-labelledby="subTitle">
+    <div class="wrap">
+      <div class="subscribe">
+        <h2 id="subTitle">订阅每周网名灵感</h2>
+        <p>每周整理一批新的网名方向与命名思路，涵盖不同风格与使用场景，适合正在挑网名、或者想换一个新名字的你。</p>
+        <form class="sub-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="输入常用邮箱地址" aria-label="邮箱地址" required>
+          <button type="submit" class="btn btn-primary">订阅灵感</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>网名大全</h3>
+        <p>专注网名推荐与命名方法分享的内容站点，提供古风、文艺、极简、英文、情侣、游戏等多类网名参考，帮助每位用户都能找到符合自己气质的昵称。</p>
+      </div>
+      <div>
+        <h3>风格导航</h3>
+        <a href="#styles">古风网名</a>
+        <a href="#styles">文艺网名</a>
+        <a href="#styles">极简明网名</a>
+        <a href="#styles">英文网名</a>
+      </div>
+      <div>
+        <h3>实用栏目</h3>
+        <a href="#method">取名方法</a>
+        <a href="#rank">热门榜单</a>
+        <a href="#mistake">常见误区</a>
+        <a href="#faq">常见问答</a>
+      </div>
+      <div>
+        <h3>关于站点</h3>
+        <a href="#top">站点首页</a>
+        <a href="#subTitle">订阅灵感</a>
+        <a href="#styles">网名搜索</a>
+        <a href="#method">命名心得</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 网名大全 · 所有内容仅供命名参考与灵感交流</span>
+      <span>本页关键词：网名大全、好听网名、个性昵称</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.wangmingdaquan.example/#website",
+      "url":"https://www.wangmingdaquan.example/",
+      "name":"网名大全",
+      "description":"网名大全提供好听、个性、有寓意的网名推荐，涵盖古风、文艺、英文、情侣、游戏等多类昵称。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.wangmingdaquan.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"FAQPage",
+      "@id":"https://www.wangmingdaquan.example/#faq",
+      "mainEntity":[
+        {"@type":"Question","name":"网名用生僻字会不会更有辨识度？","acceptedAnswer":{"@type":"Answer","text":"辨识度与可读性需要平衡。生僻字能降低撞名概率，但会影响别人念读和搜索，更推荐用常见字组合出少见词序。"}},
+        {"@type":"Question","name":"网名应该固定在几个字比较合适？","acceptedAnswer":{"@type":"Answer","text":"四到六个汉字最通用，两到三字适合游戏与短评场景，八个字以上更适合作为简介。"}},
+        {"@type":"Question","name":"如何判断一个网名是否适合长期使用？","acceptedAnswer":{"@type":"Answer","text":"可以从三年后是否尴尬、是否方便语音喊出、是否易被误读三个方面自测。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* ---------- 数据 ---------- */
+  var CARDS = [
+    {cat:'gu', tag:'古风', title:'山河意象类', desc:'从山川云雾中取材，语感舒展，适合偏好传统审美的用户。这类网名在网名大全里检索稳定，也不容易过时。', ex:'山有扶苏 · 云栖 · 听雨楼', likes:128},
+    {cat:'wen', tag:'文艺', title:'日常诗意类', desc:'把平凡的生活片段写得有温度，读起来像一句没说完的话，适合喜欢记录与分享的内容创作者。', ex:'第二页月亮 · 慢读计划 · 纸上的光', likes:96},
+    {cat:'jian', tag:'极简', title:'两字留白类', desc:'两个字承担全部画面感，干净利落，在各种界面尺寸下都不易被截断，是网名大全中实用度最高的形式。', ex:'屿舟 · 迟见 · 拾柒', likes:152},
+    {cat:'en', tag:'英文', title:'简短英文类', desc:'两到三音节的英文单词搭配数字或符号，跨平台注册占用率低，适合希望具备国际感的用户。', ex:'Luna_07 · Miro · Nova9', likes:74},
+    {cat:'qing', tag:'情侣', title:'对称成对类', desc:'用同一意象的两端构成呼应关系，两边字数一致、句式对称，视觉协调又不过分甜腻。', ex:'南风与北巷 · 半盏与余温', likes:113},
+    {cat:'you', tag:'游戏', title:'短促战斗感', desc:'两到三个字，节奏干脆，在游戏榜单中辨识度高，队友喊起来也顺口。', ex:'夜行 · 孤灯 · 破晓者', likes:88},
+    {cat:'gu', tag:'古风', title:'复姓叙事类', desc:'采用复姓加短名的结构，书写美观，带着淡淡的年代感，适合喜欢故事气的用户。', ex:'苏婉 · 沈知意 · 顾清和', likes:69},
+    {cat:'wen', tag:'文艺', title:'情绪切片类', desc:'捕捉一个具体的情绪瞬间，用短句式的网名记录下来，读起来细腻且贴近日常。', ex:'不赶时间 · 午后三点 · 半醒之间', likes:104},
+    {cat:'jian', tag:'极简', title:'单字加序号', desc:'保留一个核心字搭配数字后缀，既能快速生成多个候选，也方便形成系列化昵称。', ex:'夏_01 · 屿_12 · 鹿_7', likes:57}
+  ];
+
+  var grid = document.getElementById('cardGrid');
+  var noResult = document.getElementById('noResult');
+  var favSet = {};
+
+  function buildCard(item, index){
+    var art = document.createElement('article');
+    art.className = 'card';
+    art.setAttribute('data-cat', item.cat);
+    var key = item.cat + '-' + index;
+    art.setAttribute('data-key', key);
+    art.innerHTML =
+      '<span class="kicker">' + item.tag + '</span>' +
+      '<h3>' + item.title + '</h3>' +
+      '<p>' + item.desc + '</p>' +
+      '<div class="example">' + item.ex + '</div>' +
+      '<div class="card-foot">' +
+        '<button class="like-btn" type="button" aria-pressed="false">♡ <span>' + item.likes + '</span></button>' +
+        '<button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>' +
+      '</div>';
+
+    var likeBtn = art.querySelector('.like-btn');
+    var likeNum = likeBtn.querySelector('span');
+    var base = item.likes;
+    likeBtn.addEventListener('click', function(){
+      var on = likeBtn.classList.toggle('liked');
+      likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      likeNum.textContent = on ? base + 1 : base;
+      likeBtn.firstChild.nodeValue = on ? '♥ ' : '♡ ';
+    });
+
+    var favBtn = art.querySelector('.fav-btn');
+    favBtn.addEventListener('click', function(){
+      var on = favBtn.classList.toggle('faved');
+      favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      favBtn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      if(on){ favSet[key] = true; } else { delete favSet[key]; }
+      updateFavCount();
+    });
+
+    return art;
+  }
+
+  CARDS.forEach(function(item, i){
+    grid.appendChild(buildCard(item, i));
+  });
+
+  function updateFavCount(){
+    var n = Object.keys(favSet).length;
+    document.getElementById('favCount').textContent = '已收藏 ' + n + ' 个';
+  }
+
+  /* ---------- 筛选 + 搜索 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    Array.prototype.forEach.call(grid.children, function(card){
+      var catOk = (currentFilter === 'all') || (card.getAttribute('data-cat') === currentFilter);
+      var text = card.textContent.toLowerCase();
+      var textOk = !q || text.indexOf(q) > -1;
+      var show = catOk && textOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '关闭' : '菜单';
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.nav-link'), function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '菜单';
+      Array.prototype.forEach.call(document.querySelectorAll('.nav-link'), function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* ---------- 返回顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 订阅反馈 ---------- */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    if(!v || v.indexOf('@') < 1 || v.indexOf('.') < 0){
+      showToast('请输入有效的邮箱地址');
+      subEmail.focus();
+      return;
+    }
+    showToast('订阅成功，灵感将发送到 ' + v);
+    subEmail.value = '';
+  });
+
+  /* ---------- 复制链接（页脚提示） ---------- */
+  document.querySelector('.footer-bottom').addEventListener('click', function(){
+    if(navigator.clipboard){
+      navigator.clipboard.writeText(location.href).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制');
+    }
+  });
+
+})();
+</script>
+</body>
+</html>
